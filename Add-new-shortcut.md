@@ -1,5 +1,7 @@
-Add new shortcut
-the center of the castle :)
+Add new keyboard/mouse shortcut to the center of the castle.
 
-LBM + RBM in the Map Icon ? 
-is it possible?
+Maybe LBM + RBM in the Map Icon ? 
+
+***
+
+It is possible, although double click or CTRL+click would be better. Should be easy to implement. --Jon
