@@ -1,0 +1,1 @@
+Autosave button ON / OFF in the Options Game
