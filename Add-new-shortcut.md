@@ -1,7 +1,7 @@
 Add new keyboard/mouse shortcut to the center of the castle.
 
-Maybe LBM + RBM in the Map Icon ? 
-send geologist = G
+1. LBM + RBM in the Map Icon ? 
+2. Send geologist = G
 
 ***
 
