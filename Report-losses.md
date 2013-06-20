@@ -1,0 +1,1 @@
+1. The burn magazine = message with the number of lost resources
