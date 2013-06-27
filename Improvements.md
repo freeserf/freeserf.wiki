@@ -2,7 +2,8 @@
 
 ## Suggested improvements
 
-1. [[Upgrade massages box]]
-2. [[Add new shortcut]]
-3. [[Autosave ON/OFF]]
-4. [[Report losses]]
+* [[Upgrade massages box]]
+* [[Add new shortcut]]
+* [[Autosave ON/OFF]]
+* [[Report losses]]
+* [[Per-building statistics]]
