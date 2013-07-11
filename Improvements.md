@@ -2,6 +2,7 @@
 
 ## Suggested improvements
 
+* [Seamless Zooming](https://github.com/freeserf/freeserf/wiki/Seamless-zooming)
 * [[Upgrade massages box]]
 * [[Add new shortcut]]
 * [[Autosave ON/OFF]]
