@@ -1,0 +1,1 @@
+How about adding seamless zooming? Either w mousewheel or (as I would prefer) hold right mouse button and move mouse up/down.
