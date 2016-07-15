@@ -1,0 +1,1 @@
+* Amiga resources loading
