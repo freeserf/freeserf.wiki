@@ -1,7 +1,7 @@
 # Resources (by files)
+## gfxheader
 ## gfxchip
 ## gfxfast
-## gfxheader
 ## gfxpics
 ## music
 ## sounds
