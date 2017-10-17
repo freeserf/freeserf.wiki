@@ -5,3 +5,6 @@
 ## gfxpics
 ## music
 ## sounds
+# Resources techniques
+## Packing
+## Encryption
