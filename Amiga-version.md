@@ -1,4 +1,4 @@
-# Resources
+# Resources (by files)
 ## gfxchip
 ## gfxfast
 ## gfxheader
