@@ -1,1 +1,7 @@
-Amiga version
+# Resources
+## gfxchip
+## gfxfast
+## gfxheader
+## gfxpics
+## music
+## sounds
