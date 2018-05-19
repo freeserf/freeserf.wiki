@@ -2,7 +2,7 @@
 
 ## Suggested improvements
 
-* [[Upgrade massages box]]
+* [[Upgrade messages box]]
 * [[Add new shortcut]]
 * [[Autosave ON/OFF]]
 * [[Report losses]]
