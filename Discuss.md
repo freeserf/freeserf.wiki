@@ -82,6 +82,7 @@ This game is unique because:
 * every resource is one.  There is no "spend 160 food to improve technology".  One tree makes one log makes one plank.  One sword/shield makes one knight.  One pig feeds one miner.
 * the serf job graphics are perfect.  Watching each serf do their job is half the fun of the game.  The combat sequences are excellent.  I still cannot predict who will win until the end and I get a bit excited watching them.
 * the rules-based management (priorities, garrisons, ratios, etc.) versus direct commands.  Humans are too good at efficient direct management.  Abstracting it away to rule-making is more satisfying.  Otherwise you could simply reinforce only your weakest areas while neglecting everything else.  Even a not-terrible AI would struggle at this.
+* cannot speed time.  I prefer "go do something else" than "click fast-forward".
 
 ### what I dislike about this game
 * enemy AI is awful
