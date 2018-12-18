@@ -49,9 +49,9 @@ Now I've hopefully found gold.  If not I keep searching for it, and if I run out
 
 Now I build a second iron foundry and a second blacksmith.  By this point I hope to have these pipelines:
 
-Industry:  two iron mines, three coal mines, one gold mine, one gold smelter
-Food: one to two wheat farms, one grain mill, one baker.   One or two fishing huts if opportune
-Construction:  one sawmill, one ranger, two lumberjack huts (I torch one mid-game once most buildings are complete as they clog my roads)
+* Industry:  two iron mines, three coal mines, one gold mine, one gold smelter
+* Food: one to two wheat farms, one grain mill, one baker.   One or two fishing huts if opportune
+* Construction:  one sawmill, one ranger, two lumberjack huts (I torch one mid-game once most buildings are complete as they clog my roads)
 
 The bottleneck is always serfs transporting materials, I've never saturated more than one of each bulding type. If its a larger map I might build redundant pipelines as backups, especially if my pipelines are near enemies.  If its a really big map I might build a warehouse or two but I don't feel they are necessary.
 
