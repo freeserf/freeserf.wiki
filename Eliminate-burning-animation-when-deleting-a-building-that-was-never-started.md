@@ -1,1 +1,1 @@
-.
+With no fuel there should be no fire
