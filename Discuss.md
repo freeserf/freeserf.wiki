@@ -70,7 +70,7 @@ the pirate guy attacks a lot, prompting you to care about defense.  if it wasn't
 * Incapable of handling low birth rate.  Probably because it spams flags everywhere, wasting serfs on transport duty.
 * Incapable of handling low starting resources.  I haven't investigated why, I assume it cannot make tools in the right order.
 * Builds a million of everything, especially warehouses.  You'll see clusters of warehouses.  Think about all of the trees and stones clogging up roads to build these useless warehouses.
-* Is overally useless.  If you look at the player graphs, select the sword (military power) you'll see they never grow their army significantly.  Even if you don't attack them they cannot build an effective military pipeline.  I'm not even sure what happens when the AI gets gold, it doesn't seem to affect me.
+* Is overall useless.  If you look at the player graphs, select the sword (military power) you'll see they never grow their army significantly.  Even if you don't attack them they cannot build an effective military pipeline.  I'm not even sure what happens when the AI gets gold, it doesn't seem to affect me.
 
 ### what I like about this game
 This game is unique because:
