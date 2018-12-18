@@ -5,7 +5,7 @@ I wish this was a comment-type thread instead of a wiki.  I guess everybody can 
 ### 
 I'm curious what the plan is to implement enemy AI.  I've never played against another human nor seen anybody else's play style, so I wonder if everybody uses the same game strategy.  
 
-### Here is how I play, I'd like to hear how others play.
+### Here is how I play Settlers/Serf City, I'd like to hear how others play.
 
 I start a game with 1-3 enemy AI opponents I pick randomly, with map size usually 4.  I give myself low resources (1st notch) and low birth rate.  Enemies get mid resources (2nd notch), max intelligence and max birth rate (because they seem completely crippled with low birth rate).  I can't tell much difference between the enemy personalities except the pirate guy attacks the most.
 
