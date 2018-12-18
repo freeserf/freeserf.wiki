@@ -47,7 +47,7 @@ At this point I reinforce any weak spots near enemy borders, carefully replacing
 
 Now I've hopefully found gold.  If not I keep searching for it, and if I run out of places to look I start planning a beeline attack of enemy AI that has gold ore.  If I have iron & coal I can afford to waste some units attacking.  If I've found gold I build a gold smelter and connect it to the gold mine and any coal mine.  
 
-Now I build a second smelter and a second blacksmith.  By this point I hope to have these pipelines:
+Now I build a second iron foundry and a second blacksmith.  By this point I hope to have these pipelines:
 
 Industry:  two iron mines, three coal mines, one gold mine, one gold smelter
 Food: one to two wheat farms, one grain mill, one baker.   One or two fishing huts if opportune
