@@ -63,6 +63,8 @@ If they are far away I attack their concentrated resources.  Usually mines, as t
 
 Once you have your pipelines set up and >60% morale you've won against the AI. 
 
+If I play with more resources than Low it only lets me be lazy.  I can expand, expand, expand borders and build my pipelines when I get around to it.  Once I figured out the mechanics of the game I never really played with high resources again.  
+
 ### what I like about the enemy AI
 the pirate guy attacks a lot, prompting you to care about defense.  if it wasn't for that you wouldn't even notice the enemy until its time to win.
 
