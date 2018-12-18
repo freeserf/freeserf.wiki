@@ -79,7 +79,7 @@ This game is unique because:
 * it is very slow.  I like this compared to RTS games where success is based on multitasking skill.  I like to casually play without stress
 * the "bucket brigade" transport and road-slope system.  There is something satisfying about creating efficient production pipelines.  Settlers 3+ changed this mechanism to a "hub" type transport system and ruined it.  
 * you can understand the entire state of the economy in seconds by looking at your city roads.  You can clearly see every resource moving along.  If you are wondering why a building isn't being built, you can look at your roads and tell immediately.
-* every resource is one.  There is no "spend 160 food to improve technology".  One tree makes one board.  One sword/shield makes one knight.  One pig feeds one miner.
+* every resource is one.  There is no "spend 160 food to improve technology".  One tree makes one log makes one plank.  One sword/shield makes one knight.  One pig feeds one miner.
 * the serf job graphics are perfect.  Watching each serf do their job is half the fun of the game.  The combat sequences are excellent.  I still cannot predict who will win until the end and I get a bit excited watching them.
 * the rules-based management (priorities, garrisons, ratios, etc.) versus direct commands.  Humans are too good at efficient direct management.  Abstracting it away to rule-making is more satisfying.  Otherwise you could simply reinforce only your weakest areas while neglecting everything else.  Even a not-terrible AI would struggle at this.
 
