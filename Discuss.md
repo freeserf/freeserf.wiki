@@ -49,7 +49,7 @@ Now I've hopefully found gold.  If not I keep searching for it, and if I run out
 
 Now I build a second iron foundry and a second blacksmith.  By this point I hope to have these pipelines:
 
-* Industry:  two iron mines, three coal mines, one gold mine, one gold smelter
+* Industry:  two iron mines, three coal mines, two iron foundries, two blacksmiths, one gold mine, one gold smelter
 * Food: one to two wheat farms, one grain mill, one baker.   One or two fishing huts if opportune
 * Construction:  one sawmill, one ranger, two lumberjack huts (I torch one mid-game once most buildings are complete as they clog my roads)
 
