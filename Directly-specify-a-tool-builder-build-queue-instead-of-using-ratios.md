@@ -1,1 +1,1 @@
-.
+I realize nothing else in the game works with this type of queue, but the tool builder is special.  In the early game it is essential that he builds only to tools you need.  Its far too easily to waste your iron building fishing rods or whatever using the default settings, or waste all your planks when you need buildings.  
