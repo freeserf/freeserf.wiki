@@ -43,7 +43,7 @@ At this point I need iron.  If I haven't found iron ore yet I stop all other bui
 
 Assuming I've found iron and coal by this point I build one mine for each and a blacksmith.  I connect them up so that roads go from mines to foundry to blacksmith to castle without interfering with my wood/stone or food pipeline.  I make sure I have a grain miller and baker in my food pipeline and make sure its connected to my mines.   
 
-At this point I reinforce and weak spots near enemy borders,  carefully replacing military huts with towers where needed to ensure a single hut loss can't destroy my pipelines, and so that I have a strong platform to eventually invade the nearby AI enemies.  I rarely use garrison buildings, towers are usually enough.
+At this point I reinforce any weak spots near enemy borders, carefully replacing military huts with towers where needed to ensure a single hut loss can't destroy my pipelines, and so that I have a strong platform to eventually invade the nearby AI enemies.  I rarely use garrison buildings, towers are usually enough.
 
 Now I've hopefully found gold.  If not I keep searching for it, and if I run out of places to look I start planning a beeline attack of enemy AI that has gold ore.  If I have iron & coal I can afford to waste some units attacking.  If I've found gold I build a gold smelter and connect it to the gold mine and any coal mine.  
 
