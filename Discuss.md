@@ -55,7 +55,7 @@ Now I build a second iron foundry and a second blacksmith.  By this point I hope
 
 The bottleneck is always serfs transporting materials, I've never saturated more than one of each bulding type. If its a larger map I might build redundant pipelines as backups, especially if my pipelines are near enemies.  If its a really big map I might build a warehouse or two but I don't feel they are necessary.
 
-Then... I save and go do something else.  I check back once in a while and see how many knights I have and what the gold-morale percentage is.   Once I have some extra knights in the castle I change my closest-to-enemy garrison setting to max/med so they are better defended.  If the enemy has successfully taken over my buldings I try to repair the damage.  I wait until I have at few dozen knights in my castle and my gold-morale is at least 60%.   
+Then... I save and go do something else.  I check back once in a while and see how many knights I have and what the gold-morale percentage is.   Once I have some extra knights in the castle I change my closest-to-enemy garrison setting to max/med so they are better defended.  If the enemy has successfully taken over any of my buldings I try to repair the damage.  I wait until I have at few dozen knights in my castle and my gold-morale is at least 60%.   
 
 Then, I attack the enemy in the most destructive way possible.  If their castle is close I take the huts around it to cut it off from the rest of their lands.  Once an enemy is "decapitated" like this I consider them finished.  Often if you destroy major roads near their castle their lands are completely clogged with confused serfs and their roads queue up for miles.  Finished.
 
