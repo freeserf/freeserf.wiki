@@ -18,6 +18,7 @@ To compile and run on windows (Win7 64bit) I did the following:
 * `vcpkg integrate install`
 
 * set ENV env vars using Control Panel->Edit Environment Variables according to the HACKING.md,  point to the lib dirs downloaded by vcpkg
+
 * `SDL2DIR = C:\tools\vcpkg\packages\sdl2_x86-windows
 * `SDL2MIXERDIR = C:\tools\vcpkg\packages\sdl2-mixer_x86-windows
 * `SDL2IMAGEDIR = C:\tools\vcpkg\packages\sdl2-image_x86-windows
