@@ -24,3 +24,5 @@ vcpkg integrate install
 * FreeSerf.exe crashes saying SDL.dll is missing, you have to copy it from your SDL dir to the FreeSerf.exe dir
 * same with SDL_mixer.dll
 * once both SDL dlls in place, running FreeSerf.exe without an original game data file causes it to exit with no obvious error.  I copied my SPAE.PA file from DOS Settlers game dir into the same dir as FreeSerf.exe and the game starts correctly, with sound and music.
+
+* I suspect using vcpkg commands or AppVeyor itself (which I'm not failiar with) would be an easier way to get the SDL2 components, but I'm not sure if it will set the right env vars or if they still have to be specified.
