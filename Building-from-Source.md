@@ -26,7 +26,7 @@ To compile and run on windows (Win7 64bit) I did the following:
 
 * in a CMD window, fetch freeserf, then run cmake with CMAKE_TOOLCHAIN_FILE arg as suggested by vcpkg integrate install's output
 * `cd c:\`
-* `git clone https://github.com/freeserf/freeserf.git``
+* `git clone https://github.com/freeserf/freeserf.git`
 * `cd freeserf`
 * `mkdir build`
 * `cd build`
