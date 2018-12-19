@@ -36,6 +36,6 @@ To compile and run on windows (Win7 64bit) I did the following:
 * right click on FreeSerf project and click Build
 * if successful, the build generates c:\freeserf\build\src\Debug\FreeSerf.exe
 * done with Visual Studio, close if you want
-* copy a game data file f**rom the original Settlers/Serf City game** like SPAE.PA to the same dir FreeSerf.exe is in, c:\freeserf\build\src\Debug\
+* copy a game data file **from the original Settlers/Serf City game** like SPAE.PA to the same dir FreeSerf.exe is in, c:\freeserf\build\src\Debug\
 * copy SDL2.dll from C:\tools\vcpkg\packages\sdl2_x86-windows\bin to same dir, c:\freeserf\build\src\Debug\
 * game should start and run
