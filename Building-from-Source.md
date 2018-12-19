@@ -21,4 +21,6 @@ vcpkg integrate install
 * after doing this my cmake finally succeeded and I got FreeSerf.sln file which I could then open in Visual Studio
 * in Visual Studio I attempted to build the FreeSerf project but, as of the current freeserf build in git cmake build fails as I described and worked-around in issue #412
 * after making the changes in #412 I was able to build FreeSerf project in Visual Studio,  which generated build/src/Debug/FreeSerf.exe
-* running it without an original game data file causes it to exit with no obvious error.  I copied my SPAE.PA file from DOS Settlers game dir into the same dir as FreeSerf.exe and the game starts correctly, with sound and music.
+* FreeSerf.exe crashes saying SDL.dll is missing, you have to copy it from your SDL dir to the FreeSerf.exe dir
+* same with SDL_mixer.dll
+* once both SDL dlls in place, running FreeSerf.exe without an original game data file causes it to exit with no obvious error.  I copied my SPAE.PA file from DOS Settlers game dir into the same dir as FreeSerf.exe and the game starts correctly, with sound and music.
