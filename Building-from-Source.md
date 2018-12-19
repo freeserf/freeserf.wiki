@@ -5,9 +5,8 @@ To compile and run on windows (Win7 64bit) I did the following:
 * download/install Microsoft Visual Studio 2017 Community Edition 
 * download/install git client
 * download/install cmake  (might not be necessary, Visual Studio likely includes it)
-# start a CMD window
-
-# install vcpkg and use it to fetch SDL & libXMP libs
+* start a CMD window
+* install vcpkg and use it to fetch SDL & libXMP libs
 mkdir c:\tools
 cd c:\tools
 git clone https://github.com/Microsoft/vcpkg.git
@@ -19,14 +18,13 @@ vcpkg install sdl2-image:x86-windows
 vcpkg install libxmp-lite:x86-windows
 vcpkg integrate install
 
-# set ENV env vars using Control Panel->Edit Environment Variables according to the HACKING.md
-#   point to the lib dirs downloaded by vcpkg
+* set ENV env vars using Control Panel->Edit Environment Variables according to the HACKING.md,  point to the lib dirs downloaded by vcpkg
 SDL2DIR = C:\tools\vcpkg\packages\sdl2_x86-windows
 SDL2MIXERDIR = C:\tools\vcpkg\packages\sdl2-mixer_x86-windows
 SDL2IMAGEDIR = C:\tools\vcpkg\packages\sdl2-image_x86-windows
 XMPDIR = C:\tools\vcpkg\packages\libxmp-lite_x86-windows
 
-# fetch freeserf
+* fetch freeserf
 cd c:\
 git clone https://github.com/freeserf/freeserf.git
 cd freeserf
@@ -34,10 +32,10 @@ mkdir build
 cd build
 cmake -DCMAKE_TOOLCHAIN_FILE=c:/tools/vcpkg/scripts/buildsystems/vcpkg.cmake ..
 
-# open the generated solution file FreeSerf.sln file in Visual Studio
-# right click on FreeSerf project and click Build
-# if successful, the build generates c:\freeserf\build\src\Debug\FreeSerf.exe
-# done with Visual Studio, close if you want
-# copy a game file like SPAE.PA to the same dir FreeSerf.exe is in, c:\freeserf\build\src\Debug\
-# copy SDL2.dll from C:\tools\vcpkg\packages\sdl2_x86-windows\bin to same dir, c:\freeserf\build\src\Debug\
-# game should start and run
+* open the generated solution file FreeSerf.sln file in Visual Studio
+* right click on FreeSerf project and click Build
+* if successful, the build generates c:\freeserf\build\src\Debug\FreeSerf.exe
+* done with Visual Studio, close if you want
+* copy a game file like SPAE.PA to the same dir FreeSerf.exe is in, c:\freeserf\build\src\Debug\
+* copy SDL2.dll from C:\tools\vcpkg\packages\sdl2_x86-windows\bin to same dir, c:\freeserf\build\src\Debug\
+* game should start and run
