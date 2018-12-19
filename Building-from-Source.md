@@ -5,8 +5,7 @@ To compile and run on windows (Win7 64bit) I did the following:
 * download/install Microsoft Visual Studio 2017 Community Edition 
 * download/install git client
 * download/install cmake  (might not be necessary, Visual Studio likely includes it)
-* start a CMD window
-* install vcpkg and use it to fetch SDL & libXMP libs
+* start a CMD window, install vcpkg and use it to fetch SDL & libXMP libs
 * `mkdir c:\tools`
 * `cd c:\tools`
 * `git clone https://github.com/Microsoft/vcpkg.git`
@@ -24,7 +23,7 @@ SDL2MIXERDIR = C:\tools\vcpkg\packages\sdl2-mixer_x86-windows
 SDL2IMAGEDIR = C:\tools\vcpkg\packages\sdl2-image_x86-windows
 XMPDIR = C:\tools\vcpkg\packages\libxmp-lite_x86-windows
 
-* fetch freeserf, then run cmake with CMAKE_TOOLCHAIN_FILE arg as suggested by vcpkg integrate install's output
+* in a CMD window, fetch freeserf, then run cmake with CMAKE_TOOLCHAIN_FILE arg as suggested by vcpkg integrate install's output
 * `cd c:\
 * `git clone https://github.com/freeserf/freeserf.git
 * `cd freeserf
