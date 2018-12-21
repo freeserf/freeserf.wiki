@@ -4,7 +4,8 @@ To compile and run on windows (Win7 64bit) I did the following:
 
 * download/install Microsoft Visual Studio 2017 Community Edition 
 * download/install git client
-* download/install cmake  (might not be necessary, Visual Studio likely includes it)
+* download/install cmake  (might not be necessary, Visual Studio likely includes cmake)
+* download/install vcpkg as follows:
 * start a CMD window, install vcpkg and use it to fetch SDL & libXMP libs
 * `mkdir c:\tools`
 * `cd c:\tools`
