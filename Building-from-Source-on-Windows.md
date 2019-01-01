@@ -31,7 +31,7 @@ To compile and run on windows (Win7 64bit) I did the following:
 * `mkdir build`
 * `cd build`
 * `cmake -DCMAKE_TOOLCHAIN_FILE=c:/tools/vcpkg/scripts/buildsystems/vcpkg.cmake ..`
-
+* if successful, a FreeSerf.sln file will be generated
 * open the generated solution file FreeSerf.sln in Visual Studio
 * right click on FreeSerf project and click Build
 * if successful, the build generates c:\freeserf\build\src\Debug\FreeSerf.exe
