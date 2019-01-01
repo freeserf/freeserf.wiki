@@ -4,4 +4,4 @@ Welcome to the freeserf wiki!
 * [[Improvements]]
 * [[Roadmap]]
 * [[Discuss]]
-* [[Building from Source]]
+* [[Building from Source on Windows]]
