@@ -12,10 +12,10 @@ Log::set_file(filestr);
 
 this creates a file named console_out.txt in the FreeSerf.exe dir.  You can run FreeSerf.exe -d # where # is a loglevel from something like 0-5?  Hard to tell.  0 seems to be Verbose.
 
-Log::Logger Log::Verbose(Log::LevelVerbose, "Verbose");
-Log::Logger Log::Debug(Log::LevelDebug, "Debug");
-Log::Logger Log::Info(Log::LevelInfo, "Info");
-Log::Logger Log::Warn(Log::LevelWarn, "Warning");
-Log::Logger Log::Error(Log::LevelError, "Error");
+* Log::Logger Log::Verbose(Log::LevelVerbose, "Verbose");
+* Log::Logger Log::Debug(Log::LevelDebug, "Debug");
+* Log::Logger Log::Info(Log::LevelInfo, "Info");
+* Log::Logger Log::Warn(Log::LevelWarn, "Warning");
+* Log::Logger Log::Error(Log::LevelError, "Error");
 
 This suggests that 0 is most logging (Verbose), and 4 is least logging (Error)
