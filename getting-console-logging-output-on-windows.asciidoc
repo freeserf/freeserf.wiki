@@ -7,6 +7,7 @@ add to freeserf.cc in include section:
 add to freeserf.cc in main:
 
 > std::ofstream* filestr = new std::ofstream("console_out.txt");
+
 > Log::set_file(filestr);
 
 
