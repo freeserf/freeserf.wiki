@@ -10,7 +10,7 @@ std::ofstream* filestr = new std::ofstream("console_out.txt");
 Log::set_file(filestr);
 
 
-this creates a file named console_out.txt in the FreeSerf.exe dir.  You can run FreeSerf.exe -d # where # is a loglevel from something like 0-5?  Hard to tell.  0 seems to be Verbose.
+this creates a file named console_out.txt in the FreeSerf.exe dir.  You can run FreeSerf.exe -d # where # is a loglevel from something like 0-4?  
 
 * Log::Logger Log::Verbose(Log::LevelVerbose, "Verbose");
 * Log::Logger Log::Debug(Log::LevelDebug, "Debug");
