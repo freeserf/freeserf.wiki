@@ -1,0 +1,13 @@
+It seems that windows doesn't have a native "stdout" like linux for C++ programs.  FreeSerf has various LogLevels and writes useful information to the console which isn't viewable in windows.  To view the console in windows you can add a bit of code that writes the "cout" console to a file which can be read with notepad or some other text editor.
+
+add to freeserf.cc in include section:
+
+#include <fstream>  
+
+add to freeserf.cc in main:
+
+std::ofstream* filestr = new std::ofstream("console_out.txt");
+Log::set_file(filestr);
+
+
+this creates a file named console_out.txt in the FreeSerf.exe dir.  You can run FreeSerf.exe -d # where # is a loglevel from something like 0-5?  Hard to tell
