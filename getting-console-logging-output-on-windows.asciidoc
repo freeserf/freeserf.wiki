@@ -2,12 +2,12 @@ It seems that windows doesn't have a native "stdout" like linux for C++ programs
 
 add to freeserf.cc in include section:
 
-#include <fstream>  
+> #include <fstream>  
 
-> add to freeserf.cc in main:
+add to freeserf.cc in main:
 
-std::ofstream* filestr = new std::ofstream("console_out.txt");
-Log::set_file(filestr);
+>std::ofstream* filestr = new std::ofstream("console_out.txt");
+>Log::set_file(filestr);
 
 
 this creates a file named console_out.txt in the FreeSerf.exe dir.  You can run FreeSerf.exe -d # where # is a loglevel from something like 0-4?  
