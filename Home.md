@@ -8,3 +8,4 @@ Welcome to the freeserf wiki!
 ### Notes
 * [[Building from Source on Windows]]
 * [[getting console logging output on windows]]
+* [[Other Players]]
