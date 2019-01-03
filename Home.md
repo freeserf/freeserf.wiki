@@ -4,5 +4,7 @@ Welcome to the freeserf wiki!
 * [[Improvements]]
 * [[Roadmap]]
 * [[Discuss]]
+
+### Notes
 * [[Building from Source on Windows]]
 * [[getting console logging output on windows]]
