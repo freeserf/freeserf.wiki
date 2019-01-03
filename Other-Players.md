@@ -1,0 +1,3 @@
+The current state of the game doesn't support AI, network multiplayer, or hot-seat multiplayer.  However, it is possible to assign multiple human players during game setup and switch between the human players with the "j" key.  I don't believe it is possible to attack, though, as humans are always on the same team. 
+
+It may be possible to create an enemy to fight by creating a game with multiple human players, building a kingdom for each, then saving the game, modifying the save game text file to change the player to an AI player, and then loading the hacked game.  I am unable to get any savegames to load at all, though, so have not tested this yet.
