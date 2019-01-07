@@ -10,9 +10,10 @@ Note - changes not submitted yet
 * connect sawmill to castle
 * place two lumberjacks near corner with most trees
 * connect lumberjacks to sawmill
+* build two soldier huts as far from castle as possible, connect huts to castle
 
 ### In Progress
-* build soldier huts to expand borders
 
 
 ### Future
+* improve road connection logic, if it is considerably shorter distance to create flag in existing road and join there instead of ultimate target, do so
