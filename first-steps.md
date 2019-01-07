@@ -9,8 +9,7 @@ tlongstretch jan 07 2018
 * connect lumberjacks to sawmill
 
 ### In Progress
-
+* build soldier huts to expand borders
 
 
 ### Future
-* build soldier huts to expand borders
