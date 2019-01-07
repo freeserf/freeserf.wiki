@@ -13,7 +13,7 @@ Note - changes not submitted yet
 * build two soldier huts as far from castle as possible, connect huts to castle
 
 ### In Progress
-
+* error detection, currently making lots of blind assumptions.  Need to test placements
 
 ### Future
 * improve road connection logic, if it is considerably shorter distance to create flag in existing road and join there instead of ultimate target, do so
