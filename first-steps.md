@@ -5,11 +5,12 @@ tlongstretch jan 07 2018
 * count trees within three tiles of each corner
 * starting from corner with most trees, try to place a sawmill
 * connect sawmill to castle
+* place two lumberjacks near corner with most trees
+* connect lumberjacks to sawmill
 
 ### In Progress
 
-* place two lumberjacks near corner with most trees
-* connect lumberjacks to sawmill
+
 
 ### Future
 * build soldier huts to expand borders
