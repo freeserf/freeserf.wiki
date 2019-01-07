@@ -5,11 +5,12 @@ Note - changes not submitted yet
 ### Working
 * locate AI player's castle
 * identify six "corner" points four tiles out from castle - south, southeast, northeast, north, northwest, southwest
-* count trees within three tiles of each corner
+* count trees and stones within three tiles of each corner
 * starting from corner with most trees, try to place a sawmill
 * connect sawmill to castle
 * place two lumberjacks near corner with most trees
 * connect lumberjacks to sawmill
+* place a stonecutter near corner wiht most stones, connect to sawmill
 * build two soldier huts as far from castle as possible, connect huts to castle
 
 ### In Progress
