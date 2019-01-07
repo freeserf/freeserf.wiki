@@ -1,4 +1,7 @@
 tlongstretch jan 07 2018
+
+Note - changes not submitted yet
+
 ### Working
 * locate AI player's castle
 * identify six "corner" points four tiles out from castle - south, southeast, northeast, north, northwest, southwest
