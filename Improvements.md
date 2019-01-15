@@ -17,4 +17,3 @@
 ## Implemented improvements
 
 * [Seamless Zooming](https://github.com/freeserf/freeserf/wiki/Seamless-zooming)
-* [[Serfs move aside instead of walking through each other on roads]]
