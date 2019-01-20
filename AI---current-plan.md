@@ -13,4 +13,5 @@ To help develop the AI I have written a new overlay (like "g" debug grid overlay
 
 This list of marked positions does not need to persist through savegames and is cleared after every AI decision. 
 
+After my core AI is working I will add Character personalities.  The personalities will be implemented by each character having offest to the min/max tuning settings that change behavior.  For example Kumpy Onefinger who "loves gold above all else" would have a weighted value for gold resources when calculating value of a position for attack.
  
