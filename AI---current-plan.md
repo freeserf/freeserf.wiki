@@ -1,6 +1,7 @@
 Additional information in Issue #431
 
 Current plan is to create a new class AI with all static functions that implements the logic I describe here:
+
 https://user-images.githubusercontent.com/45954803/50936862-56afe380-1469-11e9-81d2-53ada7341095.png
 
   The AI does not need to persist any state as it is entirely rules based.  To help develop the AI I have written a new overlay (like "g" debug grid overlay) that maintains a list of MapPos with an associated color to draw dots overlaying positions the AI is "thinking about".  Here's an example:
