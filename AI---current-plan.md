@@ -1,3 +1,4 @@
+tlongstretch jan 20 2019 
 Additional information in Issue #431
 
 Current plan is to create a new class AI with all static functions that implements the logic I describe here:
