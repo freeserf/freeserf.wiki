@@ -13,7 +13,7 @@ To help develop the AI I have written a new overlay (like "g" debug grid overlay
 
 ![](https://user-images.githubusercontent.com/45954803/51300101-a6bb1700-1a22-11e9-861b-34323db31e16.gif)
 
-This list of marked positions does not need to persist through savegames and is cleared after every AI decision.  The AI loop runs in its own thread so the pace of the dot display can be changed using millisecond sleeps.  This was necessary for the grid overlay but may not be required otherwise.
+This list of marked positions does not need to persist through savegames and is cleared after every AI decision.  The AI loop runs in its own thread so the pace of the dot display can be changed using millisecond sleeps.  Threading was necessary for the grid overlay but may not be required otherwise.
 
 After my core AI is working I will add Character personalities.  The personalities will be implemented by each character having offest to the min/max tuning settings that change behavior.  For example Kumpy Onefinger who "loves gold above all else" would have a weighted value for gold resources when calculating value of a position for attack.
  
