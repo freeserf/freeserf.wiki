@@ -1,4 +1,7 @@
-tlongstretch jan 07 2018
+tlongstretch jan 20 2019
+this is deprecated.  it worked but moving on to proper implementation
+
+tlongstretch jan 07 2019
 
 Note - changes not submitted yet
 
