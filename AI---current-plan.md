@@ -3,6 +3,7 @@ Additional information in Issue #431
 Current plan is to create a new class AI with all static functions that implements the logic I describe here:
 
 ![](https://user-images.githubusercontent.com/45954803/50936862-56afe380-1469-11e9-81d2-53ada7341095.png)
+(this flowchart has a few bugs, I will update it at some point and include sending geologists)
 
   The AI does not need to persist any state as it is entirely rules based.  Along with this I want to implement the original game AI logic, or something that appears to behave the same, to maintain the game originality. 
 
