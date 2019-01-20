@@ -5,8 +5,12 @@ Current plan is to create a new class AI with all static functions that implemen
 ![](https://user-images.githubusercontent.com/45954803/50936862-56afe380-1469-11e9-81d2-53ada7341095.png)
 
 
-  The AI does not need to persist any state as it is entirely rules based.  To help develop the AI I have written a new overlay (like "g" debug grid overlay) that maintains a list of MapPos with an associated color to draw dots overlaying positions the AI is "thinking about".  Here's an example:
+  The AI does not need to persist any state as it is entirely rules based.  Along with this I want to implement the original game AI logic, or something that appears to behave the same, to maintain the game originality. 
+
+To help develop the AI I have written a new overlay (like "g" debug grid overlay) that maintains a list of MapPos with an associated color to draw dots overlaying positions the AI is "thinking about".  Here's an example:
 
 ![](https://user-images.githubusercontent.com/45954803/51300101-a6bb1700-1a22-11e9-861b-34323db31e16.gif)
 
-Along with this I want to implement the original game AI logic, or something that appears to behave the same, to maintain the game originality.  
+This list of marked positions does not need to persist through savegames and is cleared after every AI decision. 
+
+ 
