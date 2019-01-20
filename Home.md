@@ -6,7 +6,8 @@ Welcome to the freeserf wiki!
 * [[Discuss]]
 
 ### AI Status
-* [[AI - first steps]]
+* [[AI - first steps]]  deprecated
+* [[AI - current plan]] 
 
 ### Notes
 * [[Building from Source on Windows]]
