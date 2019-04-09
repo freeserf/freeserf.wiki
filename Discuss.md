@@ -91,3 +91,15 @@ This game is unique because:
 * pig farms are useless compared to wheat.  The pigs are cute, I wish they had more use.  Maybe farms are too reliable and need random "all fields die" events.  Or, if piggeries didn't require grain input they'd be better.
 * boats are useless.  Even if you happen to have an area with a lot of water - boats can't transport units!  If they could they'd be worth using.  I've played many hundreds of games and not once made good use of boats, nor needed a boatmaker.  
 * the same strategy works for every game.  The only difference is how far I have to expand to find iron and gold ore, and maybe stones if they are scarce.    
+
+## Vershner 2019/04/09:
+
+My strategy is mostly the same as yours except: 
+* I usually demolish my first round of guard huts once I have expanded beyond them. This saves more knights and opens up that valuable space near the HQ. 
+* Boats are worth having on long routes because they're faster than roads (they are always flat).
+* I build iron foundries as close to the mines as possible. No point transporting that extra material.
+* I often find I am racing an enemy to complete a guard hut and claim a particular piece of territory. If it's valuable (like a mountain) I will rearrange my whole transport system to focus on getting that guard hut complete. 
+* I never build stocks (warehouses) because they cause a bug where some goods (most noticeably stone) can no longer be supplied by the warehouse or the HQ and can only come direct from the producer. This makes all your stockpiles worthless.
+* I always demolish a military building rather than losing it to the enemy. Perhaps the game shouldn't allow this if the last knight is already out fighting, but it does so I have to use it against a human opponent. 
+
+Worst thing about the game is definitely the reliance on gold. You cannot beat a human opponent without gold, or even the AI if you can't cripple them early. Capturing a 3 knight guard hut takes 30-60 knights without gold. There really needs to be an alternative so weight-of-numbers counts more and an efficient player without gold can still beat a poor player with gold. 
