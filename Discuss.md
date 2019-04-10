@@ -103,3 +103,5 @@ My strategy is mostly the same as yours except:
 * I always demolish a military building rather than losing it to the enemy. Perhaps the game shouldn't allow this if the last knight is already out fighting, but it does so I have to use it against a human opponent. 
 
 Worst thing about the game is definitely the reliance on gold. You cannot beat a human opponent without gold, or even the AI if you can't cripple them early. Capturing a 3 knight guard hut takes 30-60 knights without gold. There really needs to be an alternative so weight-of-numbers counts more and an efficient player without gold can still beat a poor player with gold. 
+
+One other thing I would change is that attacking knights should not get stuck in traffic. The serfs should just get out of their way. It's ridiculous that traffic jams can be an effective defence. 
