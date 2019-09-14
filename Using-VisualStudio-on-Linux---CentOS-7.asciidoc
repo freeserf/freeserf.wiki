@@ -1,0 +1,72 @@
+I have taken a liking to Visual Studio but I don't like Windows.  To develop Freeserf using Visual Studio on Linux, I did:
+
+    download/install Microsoft Visual Code for linux 
+
+        rpm -ivh code-XXXX rpm that is downloaded
+
+        "code" rpm will be installed to /usr/share/code
+
+    install/update git client version 2.x (default is 1.8 which will not work for vcpkg)
+https://computingforgeeks.com/how-to-install-latest-version-of-git-git-2-x-on-centos-7/
+sudo yum remove git*
+#Add IUS CentOS 7 repo
+sudo yum -y install  https://centos7.iuscommunity.org/ius-release.rpm
+sudo yum -y install  git2u-all
+
+    download install vcpkg (assuming you already have git
+         git clone https://github.com/Microsoft/vcpkg.git
+         cd vcpkg
+         sh bootstrap.sh
+         bootstrap.sh will complain about having old gcc, follow its instructions to isntall gcc7:
+            yum install -y centos-release-scl
+            yum install -y devtoolset-7
+            scl enable devtoolset-7 bash
+         sh bootstrap.sh
+         should successfully build vcpkg, it is copied to vcpkg/toolsrc/build.rel
+            add it to your path or copy to an existing bin dir in your path
+               cp toolssrc/build.rel/vcpkg /usr/bin
+
+
+    vcpkg install sdl2
+    vcpkg install sdl2-mixer
+    vcpkg install sdl2-image
+    #  this failed for me... not sure why
+    vcpkg install libxmp-lite
+
+    vcpkg integrate install
+
+    set ENV env vars:
+ex:
+export SDL2DIR=Downloads/vcpkg/packages/sdl2_x64-linux
+export SDL2MIXERDIR=Downloads/vcpkg/packages/sdl2-mixer_x64-linux
+export SDL2IMAGEDIR=Downloads/vcpkg/packages/sdl2-image_x64-linux
+
+    in a CMD window, fetch freeserf, then run cmake with CMAKE_TOOLCHAIN_FILE arg as suggested by vcpkg integrate install's output
+
+    git clone https://github.com/freeserf/freeserf.git
+
+    cd freeserf
+
+    mkdir build
+
+    cd build
+    
+    cmake -DCMAKE_TOOLCHAIN_FILE=$HOME/Downloads/vcpkg/scripts/buildsystems/vcpkg.cmake ..
+
+
+    if successful, a FreeSerf.sln file will be generated
+
+    open the generated solution file FreeSerf.sln in Visual Studio
+
+    right click on FreeSerf project and click Build
+
+    if successful, the build generates c:\freeserf\build\src\Debug\FreeSerf.exe
+
+    done with Visual Studio, close if you want
+
+    copy a game data file from the original Settlers/Serf City game like SPAE.PA to the same dir FreeSerf.exe is in, $HOME/freeserf/build/src/Debug/
+
+    copy SDL2.dll from Downloads/vcpkg/packages/sdl2_x64-linux to same dir, $HOME/freeserf/build/src/Debug/
+
+    game should start and run
+
