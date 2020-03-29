@@ -32,7 +32,7 @@ To compile and run on windows (Win7 64bit) I did the following:
 * `cd freeserf`
 * `mkdir build`
 * `cd build`
-* `cmake -DCMAKE_TOOLCHAIN_FILE=c:/tools/vcpkg/scripts/buildsystems/vcpkg.cmake ..`
+* `cmake -G"Visual Studio 15 2017 Win64" -DCMAKE_TOOLCHAIN_FILE=c:/tools/vcpkg/scripts/buildsystems/vcpkg.cmake ..`
 ### note you might not have to do this if you set VCPKG_ROOT and CMAKE_TOOLCHAIN_FILE env vars
 ### also, you can skip command line cmake entirely and do "Open cmake..." from within visual studio
 ### note- if you get errors with google/tests, try comment out 'test' section of CMakeLists.txt:
