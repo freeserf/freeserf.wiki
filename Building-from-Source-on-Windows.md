@@ -2,7 +2,8 @@ Having never compiled code before on Windows, I struggled quite a lot getting th
 
 To compile and run on windows (Win7 64bit) I did the following:
 
-* download/install Microsoft Visual Studio 2017 Community Edition 
+* download/install Microsoft Visual Studio 2017 Community Edition
+* when choosing installation options for Visual Studio, be sure to check C++ group and 'Windows 8.1 SDK' individual component
 * download/install git client
 * download/install cmake  (might not be necessary, Visual Studio likely includes cmake)
 * start a CMD window, install vcpkg and use it to fetch SDL & libXMP libs
