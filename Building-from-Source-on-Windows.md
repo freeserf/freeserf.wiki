@@ -14,17 +14,17 @@ To compile and run on windows (Win7 64bit) I did the following:
 * `bootstrap-vcpkg.bat`
 * `vcpkg install sdl2:x86-windows`
 #### NOTE - you might need to copy the sdl2main.lib file from c:\tools\vcpkg\installed\x64-windows\lib\manual-link\ to c:\tools\vcpkg\installed\x64-windows\lib\.  I am not sure what the 'manual-link' is about but cmake won't find it there for on my new machine. 
-* `vcpkg install sdl2-mixer:x86-windows`
-* `vcpkg install sdl2-image:x86-windows`
-* `vcpkg install libxmp-lite:x86-windows`
+* `vcpkg install sdl2-mixer:x64-windows`
+* `vcpkg install sdl2-image:x64-windows`
+* `vcpkg install libxmp-lite:x64-windows`
 * `vcpkg integrate install`
 
 * set ENV env vars using Control Panel->System->Advanced System Settings->Advanced->Environment Variables according to the HACKING.md,  point to the lib dirs downloaded by vcpkg
 
-* `SDL2DIR = C:\tools\vcpkg\packages\sdl2_x86-windows`
-* `SDL2MIXERDIR = C:\tools\vcpkg\packages\sdl2-mixer_x86-windows`
-* `SDL2IMAGEDIR = C:\tools\vcpkg\packages\sdl2-image_x86-windows`
-* `XMPDIR = C:\tools\vcpkg\packages\libxmp-lite_x86-windows`
+* `SDL2DIR = C:\tools\vcpkg\packages\sdl2_x64-windows`
+* `SDL2MIXERDIR = C:\tools\vcpkg\packages\sdl2-mixer_x64-windows`
+* `SDL2IMAGEDIR = C:\tools\vcpkg\packages\sdl2-image_x64-windows`
+* `XMPDIR = C:\tools\vcpkg\packages\libxmp-lite_x64-windows`
 
 * in a CMD window, fetch freeserf, then run cmake with CMAKE_TOOLCHAIN_FILE arg as suggested by vcpkg integrate install's output
 * `cd c:\`
@@ -33,6 +33,8 @@ To compile and run on windows (Win7 64bit) I did the following:
 * `mkdir build`
 * `cd build`
 * `cmake -DCMAKE_TOOLCHAIN_FILE=c:/tools/vcpkg/scripts/buildsystems/vcpkg.cmake ..`
+### note you might not have to do this if you set VCPKG_ROOT and CMAKE_TOOLCHAIN_FILE env vars
+### also, you can skip command line cmake entirely and do "Open cmake..." from within visual studio
 * if successful, a FreeSerf.sln file will be generated
 * open the generated solution file FreeSerf.sln in Visual Studio
 * right click on FreeSerf project and click Build
