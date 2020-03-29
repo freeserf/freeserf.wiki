@@ -41,6 +41,7 @@ To compile and run on windows (Win7 64bit) I did the following:
 #  enable_testing()
 #  add_subdirectory(tests)
 #endif()
+### actually, it seems that if you build using cmake in VS, you don't even need the intermediate step of a VS project file???
 * if successful, a FreeSerf.sln file will be generated
 * open the generated solution file FreeSerf.sln in Visual Studio
 * right click on FreeSerf project and click Build
