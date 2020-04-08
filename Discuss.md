@@ -105,3 +105,13 @@ My strategy is mostly the same as yours except:
 Worst thing about the game is definitely the reliance on gold. You cannot beat a human opponent without gold, or even the AI if you can't cripple them early. Capturing a 3 knight guard hut takes 30-60 knights without gold. There really needs to be an alternative so weight-of-numbers counts more and an efficient player without gold can still beat a poor player with gold. 
 
 One other thing I would change is that attacking knights should not get stuck in traffic. The serfs should just get out of their way. It's ridiculous that traffic jams can be an effective defence. 
+
+## tlongstretch 2020/04/08:
+Ah I hadn't noticed your response until now, a year later.
+* I agree demolishing huts is often needed, however I hate that it isn't clear exactly how your borders will change when doing so.  Sometimes you end up accidently burning your own buildings because your territory shrinks more than you realize.  
+* Boats quickly move resources, when you get a large lake, but because they can't move serfs so your builders, levellers, and knights can't take advantage of them.  No way to speed up building, for example, so it doesn't seem to help much.  My experience, at least
+* Yes, foundries always right near mines if there is room, or at least in-line since total travel distance is really all that matters
+* the hut race is something I hadn't mentioned, glad you did.  It is one of the few times when it feels like you are interacting with an opponent.  This is big factor in why I minimize the number of concurrent builds, so that I can quickly build a hut if needed
+* I have never noticed the warehouse bug you describe, likely because I never build warehouses because by the time I could use them I have pretty much already won
+* I hadn't even considered demolishing them, hah.  Good idea.  I know that a single defending knight can kill many attackers, so I would rather the enemy lose some extra soldiers as knights are incredibly resource-intensive to build, even if the hut is sure to be lost.  
+* yes, I agree there needs to be some complexity beyond raw gold numbers.  I don't know what exactly.  Once I'm done my AI development I want to extend and modify the game in another "feature" branch and try some things.
