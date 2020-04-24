@@ -19,3 +19,9 @@ This list of marked positions does not need to persist through savegames and is 
 
 After my core AI is working I will add Character personalities.  The personalities will be implemented by each character having offest to the min/max tuning settings that change behavior.  For example Kumpy Onefinger who "loves gold above all else" would have a weighted value for gold resources when calculating value of a position for attack.
  
+
+
+
+tlongstretch apr 24 2020
+
+My AI is nearly complete, though not perfect.  Building a highly efficient road system is quite difficult to code.  An experienced human player should reliably defeat the AI because the AI tends to get bottlenecked on food production and delivery to mines.  I'm going to keep looking for ways to revamp it.
