@@ -13,6 +13,52 @@ Player::update_knight_morale() {
     inventory_gold += inventory->get_count_of(Resource::TypeGoldBar);
   }
 
+
+
+void
+Serf::set_fight_outcome(Serf *attacker, Serf *defender) {
+  /* Calculate "morale" for attacker. */
+  int exp_factor = 1 << (attacker->get_type() - TypeKnight0);
+  int land_factor = 0x1000;
+  if (attacker->get_owner() != game->get_map()->get_owner(attacker->pos)) {
+    land_factor = game->get_player(attacker->get_owner())->get_knight_morale();
+  }
+
+  int morale = (0x400*exp_factor * land_factor) >> 16;
+
+  /* Calculate "morale" for defender. */
+  int def_exp_factor = 1 << (defender->get_type() - TypeKnight0);
+  int def_land_factor = 0x1000;
+  if (defender->get_owner() != game->get_map()->get_owner(defender->pos)) {
+    def_land_factor =
+                   game->get_player(defender->get_owner())->get_knight_morale();
+  }
+
+  int def_morale = (0x400*def_exp_factor * def_land_factor) >> 16;
+
+  int player = -1;
+  int value = -1;
+  Type ktype = TypeNone;
+  int r = ((morale + def_morale)*game->random_int()) >> 16;
+  if (r < morale) {
+    player = defender->get_owner();
+    value = def_exp_factor;
+    ktype = defender->get_type();
+    attacker->s.attacking.attacker_won = 1;
+    Log::Debug["serf"] << "Fight: " << morale << " vs " << def_morale
+    << " (" << r << "). Attacker winning.";
+  } else {
+    player = attacker->get_owner();
+    value = exp_factor;
+    ktype = attacker->get_type();
+    attacker->s.attacking.attacker_won = 0;
+    Log::Debug["serf"] << "Fight: " << morale << " vs " << def_morale
+                       << " (" << r << "). Defender winning.";
+  }
+
+  game->get_player(player)->decrease_military_score(value);
+  attacker->s.attacking.move = game->random_int() & 0x70;
+}
   /* Sum gold deposited in military buildings */
   for (Building *building : game->get_player_buildings(this)) {
     military_gold += building->military_gold_count();
