@@ -2,6 +2,7 @@
 I am still trying to understand exactly how this calculation works, but it seems to that your knight's strength/morale is determined by a minimum base value, plus the number of gold bars you have stored (in castle, military buildings, and warehouses).   The enemy's strength is calculated the same way.  The total amount of gold ore that exists in the map is considered, along with the number of players.  However, I am not sure how this is factored.  Knights defending a building clearly have a huge advantage versus attacking knights, but this seems to erode as the game progresses.
 
 
+`
 void
 Player::update_knight_morale() {
   unsigned int inventory_gold = 0;
@@ -55,3 +56,4 @@ Player::update_knight_morale() {
     player_score >>= 1;
     enemy_score >>= 1;
   }
+`
