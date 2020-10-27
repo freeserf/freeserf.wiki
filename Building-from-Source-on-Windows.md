@@ -10,7 +10,7 @@ To compile and run on windows (Win7 64bit) I did the following:
 * start a CMD window, install vcpkg and use it to fetch SDL & libXMP libs
 * `mkdir c:\tools`
 * `cd c:\tools`
-* `git clone https://github.com/Microsoft/vcpkg.git`
+* `git clone https://github.com/Microsoft/vcpkg.git`  # IMPORTANT, you may need to clone an older version of vcpkg, as of oct 2020 I can't get the current vcpkg to work with VS2017, the bootstrap fails.  However, if I download branch 2019.07 that one works
 * `cd c:\tools\vcpkg`
 * `bootstrap-vcpkg.bat`   # if this fails saying it cannot locate visual studio, search for and downlooad 'vswhere.exe' and place it in C:\Program Files (x86)\Microsoft Visual Studio\Installer\  directory
 * `vcpkg install sdl2:x64-windows`
