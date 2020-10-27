@@ -12,7 +12,7 @@ To compile and run on windows (Win7 64bit) I did the following:
 * `cd c:\tools`
 * `git clone https://github.com/Microsoft/vcpkg.git`
 * `cd c:\tools\vcpkg`
-* `bootstrap-vcpkg.bat`
+* `bootstrap-vcpkg.bat`   # if this fails saying it cannot locate visual studio, search for and downlooad 'vswhere.exe' and place it in C:\Program Files (x86)\Microsoft Visual Studio\Installer\  directory
 * `vcpkg install sdl2:x64-windows`
 #### NOTE - you might need to copy the sdl2main.lib file from c:\tools\vcpkg\installed\x64-windows\lib\manual-link\ to c:\tools\vcpkg\installed\x64-windows\lib\.  I am not sure what the 'manual-link' is about but cmake won't find it there for on my new machine. 
 * `vcpkg install sdl2-mixer:x64-windows`
