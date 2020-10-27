@@ -6,14 +6,14 @@ To compile and run on windows (Win7 64bit) I did the following:
 * when choosing installation options for Visual Studio, be sure to check C++ group and 'Windows 8.1 SDK' individual component
 * download/install git client
 * download/install cmake  (might not be necessary, Visual Studio likely includes cmake)
-*   NOTE visual studio installs cmake at: C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+*   NOTE visual studio installs cmake at: C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe.  But this version is too old to use vcpkg!  You must download and install a newish version of cmake AND add its location to your windows Environment PATH variable
 * start a CMD window, install vcpkg and use it to fetch SDL & libXMP libs
 * `mkdir c:\tools`
 * `cd c:\tools`
 * `git clone https://github.com/Microsoft/vcpkg.git`  # IMPORTANT, you may need to clone an older version of vcpkg, as of oct 2020 I can't get the current vcpkg to work with VS2017, the bootstrap fails.  However, if I download branch 2019.07 that one works
 * `cd c:\tools\vcpkg`
 * `bootstrap-vcpkg.bat`   # if this fails saying it cannot locate visual studio, search for and downlooad 'vswhere.exe' and place it in C:\Program Files (x86)\Microsoft Visual Studio\Installer\  directory
-* AS OF 2020 I cannot get vcpkg to work at all due to multiple issues.   vcpkg needs new cmake version so you have to manually isntall cmake can't used the VS2019 verison.  vcpkg needs 7zip which it tries to fetch from nuget repo but windows7 doesn't support modern SSL and the https winhttp get fails.  after installing cmake and an SSL update it can fetch 7zip but then fails because it cannot find ninja compiler.  Downloading ninja compiler, that fails with 'cannot find build.ninja'
+* AS OF 2020 I cannot get vcpkg to work at all due to multiple issues.   vcpkg needs new cmake version so you have to manually isntall cmake can't used the VS2019 verison.  vcpkg needs 7zip which it tries to fetch from nuget repo but windows7 doesn't support modern SSL and the https winhttp get fails.  after installing cmake and an SSL update it can fetch 7zip but then fails because it cannot find ninja compiler.  Downloading ninja compiler, that fails with 'cannot find build.ninja'.  finally solved this by manually adding the <VS install root>VC\Tools\MSVC\<version>\bin\Hostx64\x64 directory to my PATH variable
 * `vcpkg install sdl2:x64-windows`
 #### NOTE - you might need to copy the sdl2main.lib file from c:\tools\vcpkg\installed\x64-windows\lib\manual-link\ to c:\tools\vcpkg\installed\x64-windows\lib\.  I am not sure what the 'manual-link' is about but cmake won't find it there for on my new machine. 
 * `vcpkg install sdl2-mixer:x64-windows`
