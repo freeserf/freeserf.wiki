@@ -6,6 +6,7 @@ To compile and run on windows (Win7 64bit) I did the following:
 * when choosing installation options for Visual Studio, be sure to check C++ group and 'Windows 8.1 SDK' individual component
 * download/install git client
 * download/install cmake  (might not be necessary, Visual Studio likely includes cmake)
+*   NOTE visual studio installs cmake at: C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
 * start a CMD window, install vcpkg and use it to fetch SDL & libXMP libs
 * `mkdir c:\tools`
 * `cd c:\tools`
@@ -33,15 +34,15 @@ To compile and run on windows (Win7 64bit) I did the following:
 * `mkdir build`
 * `cd build`
 * `cmake -G"Visual Studio 15 2017 Win64" -DCMAKE_TOOLCHAIN_FILE=c:/tools/vcpkg/scripts/buildsystems/vcpkg.cmake ..`
-### note you might not have to do this if you set VCPKG_ROOT and CMAKE_TOOLCHAIN_FILE env vars
-### also, you can skip command line cmake entirely and do "Open cmake..." from within visual studio
-### note- if you get errors with google/tests, try comment out 'test' section of CMakeLists.txt:
-#option(ENABLE_TESTS "Enable compilation of tests" OFF)
-#if(ENABLE_TESTS)
-#  enable_testing()
-#  add_subdirectory(tests)
-#endif()
-### actually, it seems that if you build using cmake in VS, you don't even need the intermediate step of a VS project file???
+###  note you might not have to do this if you set VCPKG_ROOT and CMAKE_TOOLCHAIN_FILE env vars
+###  also, you can skip command line cmake entirely and do "Open cmake..." from within visual studio
+###  note- if you get errors with google/tests, try comment out 'test' section of CMakeLists.txt:
+# option(ENABLE_TESTS "Enable compilation of tests" OFF)
+# if(ENABLE_TESTS)
+#   enable_testing()
+#   add_subdirectory(tests)
+# endif()
+###  actually, it seems that if you build using cmake in VS, you don't even need the intermediate step of a VS project file???
 * if successful, a FreeSerf.sln file will be generated
 * open the generated solution file FreeSerf.sln in Visual Studio
 * right click on FreeSerf project and click Build
