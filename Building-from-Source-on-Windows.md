@@ -37,11 +37,11 @@ To compile and run on windows (Win7 64bit) I did the following:
 ###  note you might not have to do this if you set VCPKG_ROOT and CMAKE_TOOLCHAIN_FILE env vars
 ###  also, you can skip command line cmake entirely and do "Open cmake..." from within visual studio
 ###  note- if you get errors with google/tests, try comment out 'test' section of CMakeLists.txt:
-# option(ENABLE_TESTS "Enable compilation of tests" OFF)
-# if(ENABLE_TESTS)
-#   enable_testing()
-#   add_subdirectory(tests)
-# endif()
+### option(ENABLE_TESTS "Enable compilation of tests" OFF)
+### if(ENABLE_TESTS)
+###   enable_testing()
+###   add_subdirectory(tests)
+### endif()
 ###  actually, it seems that if you build using cmake in VS, you don't even need the intermediate step of a VS project file???
 * if successful, a FreeSerf.sln file will be generated
 * open the generated solution file FreeSerf.sln in Visual Studio
