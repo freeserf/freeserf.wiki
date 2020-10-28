@@ -42,3 +42,8 @@ Press 'y' to show the AI overlay which displays any *active* debugging MapPos co
 Each AI thread logs to a separate file named ai_Player#.  However for reasons I haven't yet figured out the Player0 log is merged with the console_out.log.  I don't understand the logging code so I haven't bothered trying to fix it yet.  This separate logging is mainly done because the logging is not thread safe and does not get flushed with each write, causing lines to be merged and making it partly unreadable.  It could be made thread safe but I don't know how.
 ## switching between Human and AI using savegame/load
 To test various scenarios, you can change the 'face' in a text savegame file to 1-11 to make it an AI, and 12/13 to make it non-AI.  This makes it easier to craft specific kingdom layouts then letting the AI take over
+
+
+# Notes
+## randomization
+The AI always executes nearly all operations according to a fixed pattern, however there are a few places where randomized results occur.  Some functions that search around an area use a random start direction.  Some position lists may be shuffled before iteration.  Also, because the AI logic is run in threads separate from the game itself, the time that various actions take to execute affect when other actions are triggered.  Because of these factors you will not always get the same result when loading a saved game repeatedly.  It is probably possible to have the AI use the same random seed as the game does, but it would still be randomized a bit by the timing differences.
