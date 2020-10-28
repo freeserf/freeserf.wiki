@@ -1,7 +1,7 @@
 # Code changes to support AI
 ## new classes and functions
 ### ai.cc
-AI main logic loop. Each AI player has an associated AI class object.  This object starts a loop that executes the entire AI logic endlessly.  The AI logic is mostly represented by this diagram:  <insert link>
+AI main logic loop. Each AI player has an associated AI class object.  This object starts a loop that executes the entire AI logic endlessly (with some pauses between loops).  The AI logic is mostly represented by this diagram:  <insert link>
 
 ### ai_util.cc
 AI functions called by multiple AI logic steps.  Finding positions, sorting, counting resources, build roads.  These are all (mostly?) static functions not within the scope of the AI object (?)
@@ -27,6 +27,18 @@ Class for storing information about a road search.  Any time the AI plans to cre
 
 # AI initialization & shutdown
 ## overview
-When an AI is needed, a new AI object is created inside a new thread.  The AI thread runs independent of the main game and other AI threads and uses mutex locking when operating on shared resources.  The AI is paused if the game is paused, but not instantaneously.  It only pauses at the start of the next loop.  The AI threads are terminated when the game exits, but again not until the start of the next loop so there may be some delay exiting the game.  Also, all AI threads are terminated if any AI player has a boatbuilder.  This is a debugging hack to easily stop the AI without extra keypress code.  There is no trigger to manually start/restart the AI at this time, nor to stop/start an individual AI thread.
+When an AI is needed, a new AI object is created inside a new thread.  AI threads will be created for any players with "AI faces" which are the non-human Characters with faces 1-11.  The Human players 11&12 will not result in AI being created.  The AI thread runs independent of the main game and other AI threads and uses mutex locking when operating on shared resources.  The AI is paused if the game is paused, but not instantaneously.  It only pauses at the start of the next loop.  The AI threads are terminated when the game exits, but again not until the start of the next loop so there may be some delay exiting the game.  Also, all AI threads are terminated if any AI player has a boatbuilder.  This is a debugging hack to easily stop the AI without extra keypress code.  There is no trigger to manually start/restart the AI at this time, nor to stop/start an individual AI thread.
 ## on new game creation
 The AI objects/threads are created when the new game dialog is closed.  If the AI is created on game creation it causes problems because a random game is created on Freeserf startup which would result in AI running on a game that hasn't yet begun and will be destroyed when a "real game" is created by the human player.  
+## on game load
+If an savegame is loaded, AI players will be created as the game is loaded. 
+
+# AI interaction and debugging
+## "assisting" the AI player manually
+There is nothing stopping the game player from using the 'j' key to switch to AI players and performing player actions while the AI runs.  You can add/remove buildings and roads, click through the inventory screens and such.  However, creating/destroying roads or buildings will often cause the game to crash if performed with the AI is iterating over something.  To safely do this, wait until the AI is sleeping at the start of a new loop.
+## AI Overlay
+Press 'y' to show the AI overlay which displays any *active* debugging MapPos colored marker dots, road tracing lines, serf status text, plus some status information about the player, game speed, clicked-on-position.  
+## AI logging
+Each AI thread logs to a separate file named ai_Player#.  However for reasons I haven't yet figured out the Player0 log is merged with the console_out.log.  I don't understand the logging code so I haven't bothered trying to fix it yet.
+## switching between Human and AI using savegame/load
+To test various scenarios, a 
