@@ -10,7 +10,7 @@ The game with AI is reasonably stable, but if left running long enough will usua
 # Code changes to support AI
 ## new classes and functions
 ### ai.cc
-AI main logic loop. Each AI player has an associated AI class object.  This object starts a loop that executes the entire AI logic endlessly (with some pauses between loops).  The AI logic is mostly represented by this diagram:  !AI_flow(https://user-images.githubusercontent.com/45954803/50936862-56afe380-1469-11e9-81d2-53ada7341095.png)
+AI main logic loop. Each AI player has an associated AI class object.  This object starts a loop that executes the entire AI logic endlessly (with some pauses between loops).  The AI logic is mostly represented by this diagram:  ![](https://user-images.githubusercontent.com/45954803/50936862-56afe380-1469-11e9-81d2-53ada7341095.png)
 
 ### ai_util.cc
 AI functions called by multiple AI logic steps.  Finding positions, sorting, counting resources, build roads.  These are all (mostly?) static functions not within the scope of the AI object (?)
