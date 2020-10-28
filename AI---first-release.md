@@ -24,7 +24,7 @@ Class for storing information about a road search.  Any time the AI plans to cre
 * file stream logging to support console output logging on Windows which does not have a native console (as far as I can tell)
 ### more
 ### more
-# bug workarounds
+## bug workarounds
 I encountered many crash bugs along the way, some of which are Freeserf bugs and some are with my added code.  In some places I changed Exceptions to Warnings to avoid crashing, or made slight changes to the game code to fix the issues.  There are some bug conditions that the AI simply deals with, such as calling out missing transporters or "booting" stuck serfs by changing their Serf::State
 
 # AI initialization & shutdown
