@@ -41,7 +41,7 @@ There is nothing stopping the game player from using the 'j' key to switch to AI
 ## AI Overlay
 Press 'y' to show the AI overlay which displays any *active* debugging MapPos colored marker dots, road tracing lines, serf status text, plus some status information about the player, game speed, clicked-on-position.  
 ## AI logging
-Each AI thread logs to a separate file named ai_Player#.  However for reasons I haven't yet figured out the Player0 log is merged with the console_out.log.  I don't understand the logging code so I haven't bothered trying to fix it yet.  This separate logging is mainly done because the logging is not thread safe and does not get flushed with each write, causing lines to be merged and making it partly unreadable.  It could be made thread safe but I don't know how.
+Each AI thread logs to a separate file named ai_Player#.  However for reasons I haven't yet figured out the Player0 log is merged with the console_out.log.  I don't understand the logging code so I haven't bothered trying to fix it yet.  This separate logging is mainly done because the logging is not thread safe and does not get flushed with each write, causing lines to be merged and making it partly unreadable.  It could be made thread safe but I don't know how.  If many debug log messages are written and logging level is set to print them all, it can cause a major performance impact!
 ## switching between Human and AI using savegame/load
 To test various scenarios, you can change the 'face' in a text savegame file to 1-11 to make it an AI, and 12/13 to make it non-AI.  This makes it easier to craft specific kingdom layouts then letting the AI take over
 
