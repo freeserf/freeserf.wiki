@@ -18,7 +18,7 @@ Certain buildings greatly benefit from being connected as closely as possible.  
 ## the "best road" 
 In general, the AI will try to build the road that results in the *best overall total route, including the existing road system, from the start flag to the affinity building's flag*.  The best route is determined by various weighted factors.  The most important factor is that new road length is disfavored while using existing roads is preferred.  Note that the AI does *not* consider tile cost/road height when evaluating "best road" solutions.  Simply because I don't think it matters all that much so I didn't feel like coding it, and because the new road segments constructed as potential solutions to each nearby flag do consider terrain cost/height (I think?)
 ## AI tile pathfinding
-When building new road segments, the AI uses the exact same logic as the main game except for two things:
+When evaluating potential new road segments, the AI uses the exact same logic as the main game except for two things:
 1.  AI searches *forwards*, from START to END, instead of in reverse (END to START) as the original game does.  This is primarily to ease road-splitting, but also makes it easier to draw the AI overlay showing road building search logic as it executes.
 2.  The initial direction chosen is random.  This avoids a problem I had seen where the AI fails to build a road in a skinny corridor with obstacles on either side because it only tries one direction and ends up tracing back over itself and cannot find the routes that do work.
 ## road splitting
