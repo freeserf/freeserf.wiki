@@ -8,9 +8,8 @@ Welcome to the freeserf wiki!
 ### AI Status
 * [[AI - first steps]]  deprecated
 * [[AI - current plan]]  deprecated
-   oct28 2020
-* [[AI - first-release]]
-* [[AI road building logic and features]]
+* [[AI - first-release]]   oct28 2020
+* [[AI road building logic and features]]   oct28 2020
 
 ### Notes
 * [[Building from Source on Windows]]
