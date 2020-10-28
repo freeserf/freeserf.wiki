@@ -45,5 +45,11 @@ To test various scenarios, you can change the 'face' in a text savegame file to 
 
 
 # Notes
+## AI obeys the same rules as non-AI players
+Except for a couple of bug-workarounds, the AI player is not treated any differently than a non-AI player and does not cheat.  The underlying game rules are entirely the same.  The AI player only performs the same game actions that any player can, and operates only on knowledge available from looking at the map.  It has no real advantage over a normal player and should lose to an experienced player.  
+## AI Characters have no unique personalities yet
+The original game claims to have different personalities for the various AI characters.  In my experience playing the original game, these differences are not noticeable except that some attack more often than others.  I would like to add character personalities at some point.
+## The AI difficulty slider does nothing
+My AI can handle low resource starts far better than in the original game.  However it likely is somewhat hamstrung by low birth rate, at least to  a player that knows how to handle that.  The best way to adjust difficulty of an AI player would be give them additional starting resources.  I will add additional difficulty features at some point.
 ## randomization
 The AI executes nearly all operations according to a fixed pattern, however there are a few places where randomized results occur.  Some functions that search around an area use a random start direction.  Some position lists may be shuffled before iteration.  Also, because the AI logic is run in threads separate from the game itself, the time that various actions take to execute affect when other actions are triggered.  Because of these factors you will not always get the same result when loading a saved game repeatedly.  It is probably possible to have the AI use the same random seed as the game does, but it would still be randomized a bit by the timing differences.
