@@ -39,6 +39,6 @@ There is nothing stopping the game player from using the 'j' key to switch to AI
 ## AI Overlay
 Press 'y' to show the AI overlay which displays any *active* debugging MapPos colored marker dots, road tracing lines, serf status text, plus some status information about the player, game speed, clicked-on-position.  
 ## AI logging
-Each AI thread logs to a separate file named ai_Player[i]#[/i].  However for reasons I haven't yet figured out the Player0 log is merged with the console_out.log.  I don't understand the logging code so I haven't bothered trying to fix it yet.
+Each AI thread logs to a separate file named ai_Player*#*.  However for reasons I haven't yet figured out the Player0 log is merged with the console_out.log.  I don't understand the logging code so I haven't bothered trying to fix it yet.
 ## switching between Human and AI using savegame/load
 To test various scenarios, a 
