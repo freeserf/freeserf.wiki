@@ -30,7 +30,7 @@ The flag pathfinding is performed against the list of potential end flags that t
 ## road improvement
 The "best road" function can be called to attempt to improve an existing route between two flags.  This is done for certain important building connections such as farms<>mills<>bakers, bakers<>mines, iron-mines<>smelters, etc.  The process is identical to the new road process except that it will only build a new road if the overall total route is significantly better than that any existing route.
 ## spider-web roads
-This AI roadbuilding logic usually results in a "star network" with the castle at the center, which becomes a bottleneck.  To avoid this, a special function occasionally runs that tries to connect the lines of the star network to each other so that the star begins to look more like an orb spider web.  This works quite well. 
+The above AI roadbuilding logic usually results in a "star network" with the castle at the center, which becomes a bottleneck.  To avoid this, a special function occasionally runs that tries to connect the lines of the star network to each other so that the star begins to look more like an orb spider web.  This works quite well. 
 ## water roads
 The AI does not consider water at all when building roads and will accidentally build water routes sometimes.  This is actually a bug right now because Serfs cannot travel on water roads and so buildings connected by water roads will never be built!   This is rare because a single road cannot be on both land and water so it only ever happens when the start and end flags are right on the water.  I will eventually fix this so it never creates water roads because they are almost worthwhile.
 ## failure to connect
