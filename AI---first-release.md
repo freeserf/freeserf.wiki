@@ -26,3 +26,7 @@ Class for storing information about a road search.  Any time the AI plans to cre
 
 
 # AI initialization & shutdown
+## overview
+When an AI is needed, a new AI object is created inside a new thread.  The AI thread runs independent of the main game and other AI threads and uses mutex locking when operating on shared resources.  The AI is paused if the game is paused, but not instantaneously.  It only pauses at the start of the next loop.  The AI threads are terminated when the game exits, but again not until the start of the next loop so there may be some delay exiting the game.  Also, all AI threads are terminated if any AI player has a boatbuilder.  This is a debugging hack to easily stop the AI without extra keypress code.  There is no trigger to manually start/restart the AI at this time, nor to stop/start an individual AI thread.
+## on new game creation
+The AI objects/threads are created when the new game dialog is closed.  If the AI is created on game creation it causes problems because a random game is created on Freeserf startup which would result in AI running on a game that hasn't yet begun and will be destroyed when a "real game" is created by the human player.  
