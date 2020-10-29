@@ -22,8 +22,6 @@ Additional pathfinding logic to support more complex road placement.  There are 
 Class for storing information about a road search.  Any time the AI plans to create a road, a temporary RoadBuilder object is created to store the source flag, target flag, potential new paths to a an existing flag, and tile & flag distance from existing flags back to the target flag.  
 
 ## updates to existing code to support AI execution
-### interface.cc
-* triggers AI startup when game-init dialog is closed
 ### game.h
 * moved typedef Collection<Flag, 5000> Flags from Game:: protected to... global?  outside class.  So AI can use.  Hack.
 * include mutex
@@ -40,7 +38,11 @@ Class for storing information about a road search.  Any time the AI plans to cre
 * include fstream for console file logging
 * redirect cout to console log file
 * trigger AI startup on saved-game load
-### more
+### interface.cc
+* triggers AI startup when game-init dialog is closed
+### game-init.cc
+* workaround for https://github.com/freeserf/freeserf/issues/465
+
 ## updates to existing code to support AI (and non-AI) debugging
 ### freeserf.cc
 * file stream logging to support console output logging on Windows which does not have a native console (as far as I can tell)
