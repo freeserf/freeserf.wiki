@@ -22,6 +22,15 @@ Additional pathfinding logic to support more complex road placement.  There are 
 Class for storing information about a road search.  Any time the AI plans to create a road, a temporary RoadBuilder object is created to store the source flag, target flag, potential new paths to a an existing flag, and tile & flag distance from existing flags back to the target flag.  
 
 ## updates to existing code to support AI execution
+### building.cc
+* bug work-arounds, converted some Exceptions to warnings to avert crash
+### flag.h
+* added is_connected function
+* added comments explaining more about how Flag data works
+* added call_transporter function so AI can access it to work around missing transporter bug
+### flag.cc
+* added is_connected function
+* some bug workaround for src2->search_dir issue?
 ### game.h
 * moved typedef Collection<Flag, 5000> Flags from Game:: protected to... global?  outside class.  So AI can use.  Hack.
 * include mutex
@@ -34,6 +43,10 @@ Class for storing information about a road search.  Any time the AI plans to cre
 * ai lock/unlock bools and thread counts
 * mutex locking around many functions
 * some bug work-arounds for various update_ functions, should be replaced with proper fixes 
+### game-init.cc
+* include thread, crono
+* workaround for players3+4 not full initialized  https://github.com/freeserf/freeserf/issues/465
+* added code to cleanup AI threads when game/AI exiting
 ### freeserf.cc
 * include fstream for console file logging
 * redirect cout to console log file
@@ -49,31 +62,32 @@ Class for storing information about a road search.  Any time the AI plans to cre
 * updates to update_map_cursor_pos to support clicking on serfs to show their status text in AI Overlay
 * add 'y' button trigger to enable AI Overlay view
 * add 'w' button to enable seasonal weather grapfics (INCOMPLETE - disable this)
+### map.h
+* added extended_spiral_pos_pattern to allow larger spiral searches
+* added warning when calling original spiral_pos_pattern over its 295 offset limit
+### map.cc
+* support for extended spiral pattern
+* comment dump of original spiral pattern
+### map-geometry.h
+* added RANDOM-START cycle directions function used by AI
+### mission.h
+* added function to set player color (to work around players3+4 not full initialized  https://github.com/freeserf/freeserf/issues/465)
+* added function to get player's character name, ex "Kumpy Onefinger", for logging
+### mission.cc
+* added set_color call to work around players3+4 not full initialized  https://github.com/freeserf/freeserf/issues/465
+### player.cc
+* mutex-wrapping around knight spawn_serf calls
+### serf.h
+* added get_walking_dest function (to assist debugging?)
+* moved is_waiting bool from protected to public for stuck serf detection.  THIS MIGHT NOT BE NEEDED ANYMORE - CHECK
 ### viewport.h
 * added LayerAI for AI Overlay 
 * added various weather-graphics functions  (INCOMPLETE - disable this)
 * new function draw_ai_grid_overlay
 ### viewport.cc
 * ai overlay functions and click-to-show-status-of-a-serf on overlay
-### building.cc
-* bug work-arounds, converted some Exceptions to warnings
-### flag.h
-* added is_connected function
-* added comments explaining more about how Flag data works
-* added call_transporter function so AI can access it to work around missing transporter bug
-### flag.cc
-* added is_connected function
-* some bug workaround for src2->search_dir issue?
-### game-init.cc
-* workaround for players3+4 not full initialized  https://github.com/freeserf/freeserf/issues/465
-## updates to existing code to support AI (and non-AI) debugging
-### freeserf.cc
-* file stream logging to support console output logging on Windows which does not have a native console (as far as I can tell)
-### game-init.cc
-* include thread, crono
-* added code to cleanup AI threads when game/AI exiting
-*
-### more
+
+
 ## bug workarounds
 I encountered many crash bugs along the way, some of which are Freeserf bugs and some are with my added code.  In some places I changed Exceptions to Warnings to avoid crashing, or made slight changes to the game code to fix the issues.  There are some bug conditions that the AI simply deals with, such as calling out missing transporters or "booting" stuck serfs by changing their Serf::State
 
