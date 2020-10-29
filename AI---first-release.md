@@ -24,7 +24,11 @@ Class for storing information about a road search.  Any time the AI plans to cre
 ## updates to existing code to support AI execution
 ### interface.cc
 * triggers AI startup when game-init dialog is closed
-### game.cc?
+### game.h
+moved typedef Collection<Flag, 5000> Flags from Game:: protected to... global?  outside class.  So AI can use.  Hack.
+include mutex
+various functions to get/set/start/stop AI 
+### game.cc
 ### freeserf.cc
 * triggers AI startup on saved-game load
 ### more
