@@ -38,11 +38,14 @@ Class for storing information about a road search.  Any time the AI plans to cre
 * include fstream for console file logging
 * redirect cout to console log file
 * trigger AI startup on saved-game load
+### interface.h
+* includes ai.h
+* declares ai_ptr array for tracking AI objects
+* get_ai_ptr function so Viewport can get AI pointer for AI Overlay view
 ### interface.cc
 * triggers AI startup when game-init dialog is closed
 ### game-init.cc
-* workaround for issue-465  https://github.com/freeserf/freeserf/issues/465
-
+* workaround for players3+4 not full initialized  https://github.com/freeserf/freeserf/issues/465
 ## updates to existing code to support AI (and non-AI) debugging
 ### freeserf.cc
 * file stream logging to support console output logging on Windows which does not have a native console (as far as I can tell)
