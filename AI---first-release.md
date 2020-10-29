@@ -43,13 +43,36 @@ Class for storing information about a road search.  Any time the AI plans to cre
 * declares ai_ptr array for tracking AI objects
 * get_ai_ptr function so Viewport can get AI pointer for AI Overlay view
 ### interface.cc
+* includes thread, ai, lookup for starting and logging AI 
 * triggers AI startup when game-init dialog is closed
+* new Interface::initialize_AI function
+* updates to update_map_cursor_pos to support clicking on serfs to show their status text in AI Overlay
+* add 'y' button trigger to enable AI Overlay view
+* add 'w' button to enable seasonal weather grapfics (INCOMPLETE - disable this)
+### viewport.h
+* added LayerAI for AI Overlay 
+* added various weather-graphics functions  (INCOMPLETE - disable this)
+* new function draw_ai_grid_overlay
+### viewport.cc
+* ai overlay functions and click-to-show-status-of-a-serf on overlay
+### building.cc
+* bug work-arounds, converted some Exceptions to warnings
+### flag.h
+* added is_connected function
+* added comments explaining more about how Flag data works
+* added call_transporter function so AI can access it to work around missing transporter bug
+### flag.cc
+* added is_connected function
+* some bug workaround for src2->search_dir issue?
 ### game-init.cc
 * workaround for players3+4 not full initialized  https://github.com/freeserf/freeserf/issues/465
 ## updates to existing code to support AI (and non-AI) debugging
 ### freeserf.cc
 * file stream logging to support console output logging on Windows which does not have a native console (as far as I can tell)
-### more
+### game-init.cc
+* include thread, crono
+* added code to cleanup AI threads when game/AI exiting
+*
 ### more
 ## bug workarounds
 I encountered many crash bugs along the way, some of which are Freeserf bugs and some are with my added code.  In some places I changed Exceptions to Warnings to avoid crashing, or made slight changes to the game code to fix the issues.  There are some bug conditions that the AI simply deals with, such as calling out missing transporters or "booting" stuck serfs by changing their Serf::State
