@@ -8,7 +8,7 @@ I have only built and tested the AI on Windows 7 64bit using Visual Studio 2015/
 The game with AI is reasonably stable, but if left running long enough will usually crash.  I have started many games with 4x AI players set to high speed and left running for hours.  Sometimes the players will have expanded to cover the whole map and have lots of gold and knights.  Sometimes it crashes for various reasons.  I've run it overnight a couple times.  I have an auto-save function I was using to help debugging, I am thinking it would be wise to make it on by default.  I haven't seen any crash bugs lately that will re-trigger after a game save/load, they seem to be mostly timing bugs related to non-threadsafe actions plus some pre-existing problems with iterator invalidation that already tracked as Freeserf Issues.
 
 # Code changes to support AI
-## new classes and functions
+## all-new classes and functions
 ### ai.cc
 AI main logic loop. Each AI player has an associated AI class object.  This object starts a loop that executes the entire AI logic endlessly (with some pauses between loops).  The AI logic is mostly represented by this diagram (which is somewhat outdated):  ![](https://user-images.githubusercontent.com/45954803/50936862-56afe380-1469-11e9-81d2-53ada7341095.png)
 
@@ -24,7 +24,7 @@ Class for storing information about a road search.  Any time the AI plans to cre
 ### lookup.h
 mostly used for fetching the pretty string names of enums for debug logging, but also has some AI object definitions
 
-## updates to existing code to support AI execution
+## updates to existing freeserf code to support AI execution
 ### building.cc
 * bug work-arounds, converted some Exceptions to warnings to avert crash
 ### flag.h
