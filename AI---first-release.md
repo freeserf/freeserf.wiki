@@ -21,6 +21,9 @@ Additional pathfinding logic to support more complex road placement.  There are 
 ### ai_roadbuilder.cc
 Class for storing information about a road search.  Any time the AI plans to create a road, a temporary RoadBuilder object is created to store the source flag, target flag, potential new paths to a an existing flag, and tile & flag distance from existing flags back to the target flag.  
 
+### lookup.h
+mostly used for fetching the pretty string names of enums for debug logging, but also has some AI object definitions
+
 ## updates to existing code to support AI execution
 ### building.cc
 * bug work-arounds, converted some Exceptions to warnings to avert crash
