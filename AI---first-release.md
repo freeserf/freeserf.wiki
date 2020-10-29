@@ -100,7 +100,7 @@ When an AI is needed, a new AI object is created inside a new thread.  AI thread
 ## on new game creation
 The AI objects/threads are created when the new game dialog is closed.  If the AI is created on game creation it causes problems because a random game is created on Freeserf startup which would result in AI running on a game that hasn't yet begun and will be destroyed when a "real game" is created by the human player.  
 ## on game load
-If an savegame is loaded, AI players will be created as the game is loaded. 
+If a savegame is loaded, AI players will be created as the game is loaded. 
 
 # AI interaction and debugging
 ## "assisting" the AI player manually
