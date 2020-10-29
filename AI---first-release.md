@@ -41,7 +41,7 @@ Class for storing information about a road search.  Any time the AI plans to cre
 ### interface.cc
 * triggers AI startup when game-init dialog is closed
 ### game-init.cc
-* workaround for https://github.com/freeserf/freeserf/issues/465
+* workaround for issue-465  https://github.com/freeserf/freeserf/issues/465
 
 ## updates to existing code to support AI (and non-AI) debugging
 ### freeserf.cc
