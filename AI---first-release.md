@@ -31,8 +31,15 @@ Class for storing information about a road search.  Any time the AI plans to cre
 * function to get game speed
 * function to get flags collection
 ### game.cc
+* include set
+* add mutex
+* ai lock/unlock bools and thread counts
+* mutex locking around many functions
+* some bug work-arounds for various update_ functions, should be replaced with proper fixes 
 ### freeserf.cc
-* triggers AI startup on saved-game load
+* include fstream for console file logging
+* redirect cout to console log file
+* trigger AI startup on saved-game load
 ### more
 ## updates to existing code to support AI (and non-AI) debugging
 ### freeserf.cc
