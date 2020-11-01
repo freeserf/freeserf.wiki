@@ -14,7 +14,6 @@ To compile and run on windows (Win7 64bit) I did the following:
 * `cd c:\tools\vcpkg`
 * `bootstrap-vcpkg.bat -disableMetrics`   # if this fails saying it cannot locate visual studio, search for and downlooad 'vswhere.exe' and place it in C:\Program Files (x86)\Microsoft Visual Studio\Installer\  directory
 * most of my vcpkg issues were resolved by running windows update
-* AS OF 2020 I cannot get vcpkg to work at all due to multiple issues.   vcpkg needs new cmake version so you have to manually isntall cmake can't used the VS2019 verison.  vcpkg needs 7zip which it tries to fetch from nuget repo but windows7 doesn't support modern SSL and the https winhttp get fails.  after installing cmake and an SSL update it can fetch 7zip but then fails because it cannot find ninja compiler.  Downloading ninja compiler, that fails with 'cannot find build.ninja'.  finally solved this by manually adding the <VS install root>VC\Tools\MSVC\<version>\bin\Hostx64\x64 directory to my PATH variable
 * `vcpkg install sdl2:x64-windows`
 #### NOTE - you might need to copy the sdl2main.lib file from c:\tools\vcpkg\installed\x64-windows\lib\manual-link\ to c:\tools\vcpkg\installed\x64-windows\lib\.  I am not sure what the 'manual-link' is about but cmake won't find it there for on my new machine. 
 * `vcpkg install sdl2-mixer:x64-windows`
