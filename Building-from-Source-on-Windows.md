@@ -1,5 +1,7 @@
 Having never compiled code before on Windows, I struggled quite a lot getting the game to compile and run from source.  The HACKING.md file was very helpful but not quite enough.
 
+### extra note - the appveyor.yml file at the top level of the freeserf source dir basically contains instructions on how to build on windows.  It isn't exactly the same as I use below, but it is another good reference.
+
 To compile and run on windows (Win7 64bit) I did the following:
 
 * download/install Microsoft Visual Studio 2017 Community Edition
